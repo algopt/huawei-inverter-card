@@ -1,0 +1,7 @@
+{
+  "name": "Huawei Inverter Status Card",
+  "description": "A Lovelace card for tracking Huawei solar inverter state changes, grid outages and fault events.",
+  "render_readme": true,
+  "domains": ["sensor"],
+  "iot_class": "local_polling"
+}
