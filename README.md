@@ -41,7 +41,7 @@ Built for use with the [Huawei Solar integration](https://github.com/wlcrs/huawe
 
 > **Tip:** If you have SSH access, you can update the card in one command:
 > ```bash
-> curl -o /config/www/inverter-status-card.js "https://raw.githubusercontent.com/algopt/huawei-inverter-card/main/inverter-status-card.js"
+> curl -o /config/www/inverter-status-card.js "https://raw.githubusercontent.com/YOUR_USERNAME/huawei-inverter-card/main/inverter-status-card.js"
 > ```
 
 ### Adding the card to your dashboard
@@ -76,7 +76,6 @@ max_events: 50
 | 🟢 Green | On Grid |
 | 🟠 Orange | Off Grid, Discharging |
 | 🔴 Red | Fault, Shutdown |
-| 🔵 Blue | Charging |
 | 🟣 Purple | Standby states |
 | ⚪ Gray | Unavailable, Unknown |
 
